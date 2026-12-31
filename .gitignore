@@ -7,6 +7,9 @@
 build/
 WebContent/WEB-INF/classes/
 
+# 第三方二进制依赖（按 README 第 3 步自行放入）
+WebContent/WEB-INF/lib/*.jar
+
 # IDE
 .idea/
 *.iml
